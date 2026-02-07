@@ -75,7 +75,7 @@
     "typescript": "^5.8.3",
     "vite-plugin-peggy-loader": "^2.0.1",
     "vitest": "^3.2.4",
-    "webpack": "^5.99.8",
+    "webpack": "^5.104.1",
     "webpack-bundle-analyzer": "^4.10.2",
     "webpack-cli": "^5.1.4",
     "yargs": "^17.7.2"
